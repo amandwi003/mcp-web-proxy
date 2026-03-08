@@ -1,0 +1,30 @@
+{
+  "name": "mcp-web-proxy",
+  "version": "1.0.0",
+  "description": "Standalone Node.js HTTP MCP proxy. Deploy on Railway as a separate service. Exposes public and secure MCP endpoints with read-only safeguard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development nodemon server.js"
+  },
+  "keywords": [
+    "mcp",
+    "proxy",
+    "node",
+    "express",
+    "streaming",
+    "railway"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
